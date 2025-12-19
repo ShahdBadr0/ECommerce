@@ -1,0 +1,68 @@
+D:\Route\API\ECommerce\Infurastructue\Presentaion\bin\Debug\net8.0\Presentaion.deps.json
+D:\Route\API\ECommerce\Infurastructue\Presentaion\bin\Debug\net8.0\Presentaion.dll
+D:\Route\API\ECommerce\Infurastructue\Presentaion\bin\Debug\net8.0\Presentaion.pdb
+D:\Route\API\ECommerce\Infurastructue\Presentaion\bin\Debug\net8.0\Services.Abstraction.dll
+D:\Route\API\ECommerce\Infurastructue\Presentaion\bin\Debug\net8.0\Shared.dll
+D:\Route\API\ECommerce\Infurastructue\Presentaion\bin\Debug\net8.0\Services.Abstraction.pdb
+D:\Route\API\ECommerce\Infurastructue\Presentaion\bin\Debug\net8.0\Shared.pdb
+D:\Route\API\ECommerce\Infurastructue\Presentaion\obj\Debug\net8.0\Presentaion.csproj.AssemblyReference.cache
+D:\Route\API\ECommerce\Infurastructue\Presentaion\obj\Debug\net8.0\Presentaion.GeneratedMSBuildEditorConfig.editorconfig
+D:\Route\API\ECommerce\Infurastructue\Presentaion\obj\Debug\net8.0\Presentaion.AssemblyInfoInputs.cache
+D:\Route\API\ECommerce\Infurastructue\Presentaion\obj\Debug\net8.0\Presentaion.AssemblyInfo.cs
+D:\Route\API\ECommerce\Infurastructue\Presentaion\obj\Debug\net8.0\Presentaion.csproj.CoreCompileInputs.cache
+D:\Route\API\ECommerce\Infurastructue\Presentaion\obj\Debug\net8.0\Presenta.2414994F.Up2Date
+D:\Route\API\ECommerce\Infurastructue\Presentaion\obj\Debug\net8.0\Presentaion.dll
+D:\Route\API\ECommerce\Infurastructue\Presentaion\obj\Debug\net8.0\refint\Presentaion.dll
+D:\Route\API\ECommerce\Infurastructue\Presentaion\obj\Debug\net8.0\Presentaion.pdb
+D:\Route\API\ECommerce\Infurastructue\Presentaion\obj\Debug\net8.0\ref\Presentaion.dll
+D:\Route\APIs\New folder\ECommerce\ECommerce\Infurastructue\Presentaion\obj\Debug\net8.0\Presentaion.csproj.AssemblyReference.cache
+D:\Route\APIs\New folder\ECommerce\ECommerce\Infurastructue\Presentaion\obj\Debug\net8.0\Presentaion.GeneratedMSBuildEditorConfig.editorconfig
+D:\Route\APIs\New folder\ECommerce\ECommerce\Infurastructue\Presentaion\obj\Debug\net8.0\Presentaion.AssemblyInfoInputs.cache
+D:\Route\APIs\New folder\ECommerce\ECommerce\Infurastructue\Presentaion\obj\Debug\net8.0\Presentaion.AssemblyInfo.cs
+D:\Route\APIs\New folder\ECommerce\ECommerce\Infurastructue\Presentaion\obj\Debug\net8.0\Presentaion.csproj.CoreCompileInputs.cache
+D:\Route\APIs\New folder\ECommerce\ECommerce\Infurastructue\Presentaion\obj\Debug\net8.0\Presentaion.dll
+D:\Route\APIs\New folder\ECommerce\ECommerce\Infurastructue\Presentaion\obj\Debug\net8.0\refint\Presentaion.dll
+D:\Route\APIs\New folder\ECommerce\ECommerce\Infurastructue\Presentaion\obj\Debug\net8.0\Presentaion.pdb
+D:\Route\APIs\New folder\ECommerce\ECommerce\Infurastructue\Presentaion\bin\Debug\net8.0\Presentaion.deps.json
+D:\Route\APIs\New folder\ECommerce\ECommerce\Infurastructue\Presentaion\bin\Debug\net8.0\Presentaion.dll
+D:\Route\APIs\New folder\ECommerce\ECommerce\Infurastructue\Presentaion\bin\Debug\net8.0\Presentaion.pdb
+D:\Route\APIs\New folder\ECommerce\ECommerce\Infurastructue\Presentaion\bin\Debug\net8.0\Services.Abstraction.dll
+D:\Route\APIs\New folder\ECommerce\ECommerce\Infurastructue\Presentaion\bin\Debug\net8.0\Shared.dll
+D:\Route\APIs\New folder\ECommerce\ECommerce\Infurastructue\Presentaion\bin\Debug\net8.0\Services.Abstraction.pdb
+D:\Route\APIs\New folder\ECommerce\ECommerce\Infurastructue\Presentaion\bin\Debug\net8.0\Shared.pdb
+D:\Route\APIs\New folder\ECommerce\ECommerce\Infurastructue\Presentaion\obj\Debug\net8.0\Presenta.2414994F.Up2Date
+D:\Route\APIs\New folder\ECommerce\ECommerce\Infurastructue\Presentaion\obj\Debug\net8.0\ref\Presentaion.dll
+C:\Users\SHAHD BADR\OneDrive\Desktop\ECommerce\ECommerce\ECommerce\Infurastructue\Presentaion\bin\Debug\net8.0\Presentaion.deps.json
+C:\Users\SHAHD BADR\OneDrive\Desktop\ECommerce\ECommerce\ECommerce\Infurastructue\Presentaion\bin\Debug\net8.0\Presentaion.dll
+C:\Users\SHAHD BADR\OneDrive\Desktop\ECommerce\ECommerce\ECommerce\Infurastructue\Presentaion\bin\Debug\net8.0\Presentaion.pdb
+C:\Users\SHAHD BADR\OneDrive\Desktop\ECommerce\ECommerce\ECommerce\Infurastructue\Presentaion\bin\Debug\net8.0\Services.Abstraction.dll
+C:\Users\SHAHD BADR\OneDrive\Desktop\ECommerce\ECommerce\ECommerce\Infurastructue\Presentaion\bin\Debug\net8.0\Shared.dll
+C:\Users\SHAHD BADR\OneDrive\Desktop\ECommerce\ECommerce\ECommerce\Infurastructue\Presentaion\bin\Debug\net8.0\Services.Abstraction.pdb
+C:\Users\SHAHD BADR\OneDrive\Desktop\ECommerce\ECommerce\ECommerce\Infurastructue\Presentaion\bin\Debug\net8.0\Shared.pdb
+C:\Users\SHAHD BADR\OneDrive\Desktop\ECommerce\ECommerce\ECommerce\Infurastructue\Presentaion\obj\Debug\net8.0\Presentaion.csproj.AssemblyReference.cache
+C:\Users\SHAHD BADR\OneDrive\Desktop\ECommerce\ECommerce\ECommerce\Infurastructue\Presentaion\obj\Debug\net8.0\Presentaion.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\SHAHD BADR\OneDrive\Desktop\ECommerce\ECommerce\ECommerce\Infurastructue\Presentaion\obj\Debug\net8.0\Presentaion.AssemblyInfoInputs.cache
+C:\Users\SHAHD BADR\OneDrive\Desktop\ECommerce\ECommerce\ECommerce\Infurastructue\Presentaion\obj\Debug\net8.0\Presentaion.AssemblyInfo.cs
+C:\Users\SHAHD BADR\OneDrive\Desktop\ECommerce\ECommerce\ECommerce\Infurastructue\Presentaion\obj\Debug\net8.0\Presentaion.csproj.CoreCompileInputs.cache
+C:\Users\SHAHD BADR\OneDrive\Desktop\ECommerce\ECommerce\ECommerce\Infurastructue\Presentaion\obj\Debug\net8.0\Presenta.2414994F.Up2Date
+C:\Users\SHAHD BADR\OneDrive\Desktop\ECommerce\ECommerce\ECommerce\Infurastructue\Presentaion\obj\Debug\net8.0\Presentaion.dll
+C:\Users\SHAHD BADR\OneDrive\Desktop\ECommerce\ECommerce\ECommerce\Infurastructue\Presentaion\obj\Debug\net8.0\refint\Presentaion.dll
+C:\Users\SHAHD BADR\OneDrive\Desktop\ECommerce\ECommerce\ECommerce\Infurastructue\Presentaion\obj\Debug\net8.0\Presentaion.pdb
+C:\Users\SHAHD BADR\OneDrive\Desktop\ECommerce\ECommerce\ECommerce\Infurastructue\Presentaion\obj\Debug\net8.0\ref\Presentaion.dll
+C:\Users\SHAHD BADR\OneDrive\Desktop\shit\ECommerce\ECommerce\ECommerce\Infurastructue\Presentaion\bin\Debug\net8.0\Presentaion.deps.json
+C:\Users\SHAHD BADR\OneDrive\Desktop\shit\ECommerce\ECommerce\ECommerce\Infurastructue\Presentaion\bin\Debug\net8.0\Presentaion.dll
+C:\Users\SHAHD BADR\OneDrive\Desktop\shit\ECommerce\ECommerce\ECommerce\Infurastructue\Presentaion\bin\Debug\net8.0\Presentaion.pdb
+C:\Users\SHAHD BADR\OneDrive\Desktop\shit\ECommerce\ECommerce\ECommerce\Infurastructue\Presentaion\bin\Debug\net8.0\Services.Abstraction.dll
+C:\Users\SHAHD BADR\OneDrive\Desktop\shit\ECommerce\ECommerce\ECommerce\Infurastructue\Presentaion\bin\Debug\net8.0\Shared.dll
+C:\Users\SHAHD BADR\OneDrive\Desktop\shit\ECommerce\ECommerce\ECommerce\Infurastructue\Presentaion\bin\Debug\net8.0\Services.Abstraction.pdb
+C:\Users\SHAHD BADR\OneDrive\Desktop\shit\ECommerce\ECommerce\ECommerce\Infurastructue\Presentaion\bin\Debug\net8.0\Shared.pdb
+C:\Users\SHAHD BADR\OneDrive\Desktop\shit\ECommerce\ECommerce\ECommerce\Infurastructue\Presentaion\obj\Debug\net8.0\Presentaion.csproj.AssemblyReference.cache
+C:\Users\SHAHD BADR\OneDrive\Desktop\shit\ECommerce\ECommerce\ECommerce\Infurastructue\Presentaion\obj\Debug\net8.0\Presentaion.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\SHAHD BADR\OneDrive\Desktop\shit\ECommerce\ECommerce\ECommerce\Infurastructue\Presentaion\obj\Debug\net8.0\Presentaion.AssemblyInfoInputs.cache
+C:\Users\SHAHD BADR\OneDrive\Desktop\shit\ECommerce\ECommerce\ECommerce\Infurastructue\Presentaion\obj\Debug\net8.0\Presentaion.AssemblyInfo.cs
+C:\Users\SHAHD BADR\OneDrive\Desktop\shit\ECommerce\ECommerce\ECommerce\Infurastructue\Presentaion\obj\Debug\net8.0\Presentaion.csproj.CoreCompileInputs.cache
+C:\Users\SHAHD BADR\OneDrive\Desktop\shit\ECommerce\ECommerce\ECommerce\Infurastructue\Presentaion\obj\Debug\net8.0\Presenta.2414994F.Up2Date
+C:\Users\SHAHD BADR\OneDrive\Desktop\shit\ECommerce\ECommerce\ECommerce\Infurastructue\Presentaion\obj\Debug\net8.0\Presentaion.dll
+C:\Users\SHAHD BADR\OneDrive\Desktop\shit\ECommerce\ECommerce\ECommerce\Infurastructue\Presentaion\obj\Debug\net8.0\refint\Presentaion.dll
+C:\Users\SHAHD BADR\OneDrive\Desktop\shit\ECommerce\ECommerce\ECommerce\Infurastructue\Presentaion\obj\Debug\net8.0\Presentaion.pdb
+C:\Users\SHAHD BADR\OneDrive\Desktop\shit\ECommerce\ECommerce\ECommerce\Infurastructue\Presentaion\obj\Debug\net8.0\ref\Presentaion.dll

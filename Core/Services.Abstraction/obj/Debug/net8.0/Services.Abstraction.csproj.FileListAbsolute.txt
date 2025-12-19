@@ -1,0 +1,60 @@
+D:\Route\API\ECommerce\Core\Services.Abstraction\bin\Debug\net8.0\Services.Abstraction.deps.json
+D:\Route\API\ECommerce\Core\Services.Abstraction\bin\Debug\net8.0\Services.Abstraction.dll
+D:\Route\API\ECommerce\Core\Services.Abstraction\bin\Debug\net8.0\Services.Abstraction.pdb
+D:\Route\API\ECommerce\Core\Services.Abstraction\bin\Debug\net8.0\Shared.dll
+D:\Route\API\ECommerce\Core\Services.Abstraction\bin\Debug\net8.0\Shared.pdb
+D:\Route\API\ECommerce\Core\Services.Abstraction\obj\Debug\net8.0\Services.Abstraction.csproj.AssemblyReference.cache
+D:\Route\API\ECommerce\Core\Services.Abstraction\obj\Debug\net8.0\Services.Abstraction.GeneratedMSBuildEditorConfig.editorconfig
+D:\Route\API\ECommerce\Core\Services.Abstraction\obj\Debug\net8.0\Services.Abstraction.AssemblyInfoInputs.cache
+D:\Route\API\ECommerce\Core\Services.Abstraction\obj\Debug\net8.0\Services.Abstraction.AssemblyInfo.cs
+D:\Route\API\ECommerce\Core\Services.Abstraction\obj\Debug\net8.0\Services.Abstraction.csproj.CoreCompileInputs.cache
+D:\Route\API\ECommerce\Core\Services.Abstraction\obj\Debug\net8.0\Services.4D1A1826.Up2Date
+D:\Route\API\ECommerce\Core\Services.Abstraction\obj\Debug\net8.0\Services.Abstraction.dll
+D:\Route\API\ECommerce\Core\Services.Abstraction\obj\Debug\net8.0\refint\Services.Abstraction.dll
+D:\Route\API\ECommerce\Core\Services.Abstraction\obj\Debug\net8.0\Services.Abstraction.pdb
+D:\Route\API\ECommerce\Core\Services.Abstraction\obj\Debug\net8.0\ref\Services.Abstraction.dll
+D:\Route\APIs\New folder\ECommerce\ECommerce\Core\Services.Abstraction\bin\Debug\net8.0\Services.Abstraction.deps.json
+D:\Route\APIs\New folder\ECommerce\ECommerce\Core\Services.Abstraction\bin\Debug\net8.0\Services.Abstraction.dll
+D:\Route\APIs\New folder\ECommerce\ECommerce\Core\Services.Abstraction\bin\Debug\net8.0\Services.Abstraction.pdb
+D:\Route\APIs\New folder\ECommerce\ECommerce\Core\Services.Abstraction\bin\Debug\net8.0\Shared.dll
+D:\Route\APIs\New folder\ECommerce\ECommerce\Core\Services.Abstraction\bin\Debug\net8.0\Shared.pdb
+D:\Route\APIs\New folder\ECommerce\ECommerce\Core\Services.Abstraction\obj\Debug\net8.0\Services.Abstraction.csproj.AssemblyReference.cache
+D:\Route\APIs\New folder\ECommerce\ECommerce\Core\Services.Abstraction\obj\Debug\net8.0\Services.Abstraction.GeneratedMSBuildEditorConfig.editorconfig
+D:\Route\APIs\New folder\ECommerce\ECommerce\Core\Services.Abstraction\obj\Debug\net8.0\Services.Abstraction.AssemblyInfoInputs.cache
+D:\Route\APIs\New folder\ECommerce\ECommerce\Core\Services.Abstraction\obj\Debug\net8.0\Services.Abstraction.AssemblyInfo.cs
+D:\Route\APIs\New folder\ECommerce\ECommerce\Core\Services.Abstraction\obj\Debug\net8.0\Services.Abstraction.csproj.CoreCompileInputs.cache
+D:\Route\APIs\New folder\ECommerce\ECommerce\Core\Services.Abstraction\obj\Debug\net8.0\Services.4D1A1826.Up2Date
+D:\Route\APIs\New folder\ECommerce\ECommerce\Core\Services.Abstraction\obj\Debug\net8.0\Services.Abstraction.dll
+D:\Route\APIs\New folder\ECommerce\ECommerce\Core\Services.Abstraction\obj\Debug\net8.0\refint\Services.Abstraction.dll
+D:\Route\APIs\New folder\ECommerce\ECommerce\Core\Services.Abstraction\obj\Debug\net8.0\Services.Abstraction.pdb
+D:\Route\APIs\New folder\ECommerce\ECommerce\Core\Services.Abstraction\obj\Debug\net8.0\ref\Services.Abstraction.dll
+C:\Users\SHAHD BADR\OneDrive\Desktop\ECommerce\ECommerce\ECommerce\Core\Services.Abstraction\bin\Debug\net8.0\Services.Abstraction.deps.json
+C:\Users\SHAHD BADR\OneDrive\Desktop\ECommerce\ECommerce\ECommerce\Core\Services.Abstraction\bin\Debug\net8.0\Services.Abstraction.dll
+C:\Users\SHAHD BADR\OneDrive\Desktop\ECommerce\ECommerce\ECommerce\Core\Services.Abstraction\bin\Debug\net8.0\Services.Abstraction.pdb
+C:\Users\SHAHD BADR\OneDrive\Desktop\ECommerce\ECommerce\ECommerce\Core\Services.Abstraction\bin\Debug\net8.0\Shared.dll
+C:\Users\SHAHD BADR\OneDrive\Desktop\ECommerce\ECommerce\ECommerce\Core\Services.Abstraction\bin\Debug\net8.0\Shared.pdb
+C:\Users\SHAHD BADR\OneDrive\Desktop\ECommerce\ECommerce\ECommerce\Core\Services.Abstraction\obj\Debug\net8.0\Services.Abstraction.csproj.AssemblyReference.cache
+C:\Users\SHAHD BADR\OneDrive\Desktop\ECommerce\ECommerce\ECommerce\Core\Services.Abstraction\obj\Debug\net8.0\Services.Abstraction.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\SHAHD BADR\OneDrive\Desktop\ECommerce\ECommerce\ECommerce\Core\Services.Abstraction\obj\Debug\net8.0\Services.Abstraction.AssemblyInfoInputs.cache
+C:\Users\SHAHD BADR\OneDrive\Desktop\ECommerce\ECommerce\ECommerce\Core\Services.Abstraction\obj\Debug\net8.0\Services.Abstraction.AssemblyInfo.cs
+C:\Users\SHAHD BADR\OneDrive\Desktop\ECommerce\ECommerce\ECommerce\Core\Services.Abstraction\obj\Debug\net8.0\Services.Abstraction.csproj.CoreCompileInputs.cache
+C:\Users\SHAHD BADR\OneDrive\Desktop\ECommerce\ECommerce\ECommerce\Core\Services.Abstraction\obj\Debug\net8.0\Services.4D1A1826.Up2Date
+C:\Users\SHAHD BADR\OneDrive\Desktop\ECommerce\ECommerce\ECommerce\Core\Services.Abstraction\obj\Debug\net8.0\Services.Abstraction.dll
+C:\Users\SHAHD BADR\OneDrive\Desktop\ECommerce\ECommerce\ECommerce\Core\Services.Abstraction\obj\Debug\net8.0\refint\Services.Abstraction.dll
+C:\Users\SHAHD BADR\OneDrive\Desktop\ECommerce\ECommerce\ECommerce\Core\Services.Abstraction\obj\Debug\net8.0\Services.Abstraction.pdb
+C:\Users\SHAHD BADR\OneDrive\Desktop\ECommerce\ECommerce\ECommerce\Core\Services.Abstraction\obj\Debug\net8.0\ref\Services.Abstraction.dll
+C:\Users\SHAHD BADR\OneDrive\Desktop\shit\ECommerce\ECommerce\ECommerce\Core\Services.Abstraction\bin\Debug\net8.0\Services.Abstraction.deps.json
+C:\Users\SHAHD BADR\OneDrive\Desktop\shit\ECommerce\ECommerce\ECommerce\Core\Services.Abstraction\bin\Debug\net8.0\Services.Abstraction.dll
+C:\Users\SHAHD BADR\OneDrive\Desktop\shit\ECommerce\ECommerce\ECommerce\Core\Services.Abstraction\bin\Debug\net8.0\Services.Abstraction.pdb
+C:\Users\SHAHD BADR\OneDrive\Desktop\shit\ECommerce\ECommerce\ECommerce\Core\Services.Abstraction\bin\Debug\net8.0\Shared.dll
+C:\Users\SHAHD BADR\OneDrive\Desktop\shit\ECommerce\ECommerce\ECommerce\Core\Services.Abstraction\bin\Debug\net8.0\Shared.pdb
+C:\Users\SHAHD BADR\OneDrive\Desktop\shit\ECommerce\ECommerce\ECommerce\Core\Services.Abstraction\obj\Debug\net8.0\Services.Abstraction.csproj.AssemblyReference.cache
+C:\Users\SHAHD BADR\OneDrive\Desktop\shit\ECommerce\ECommerce\ECommerce\Core\Services.Abstraction\obj\Debug\net8.0\Services.Abstraction.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\SHAHD BADR\OneDrive\Desktop\shit\ECommerce\ECommerce\ECommerce\Core\Services.Abstraction\obj\Debug\net8.0\Services.Abstraction.AssemblyInfoInputs.cache
+C:\Users\SHAHD BADR\OneDrive\Desktop\shit\ECommerce\ECommerce\ECommerce\Core\Services.Abstraction\obj\Debug\net8.0\Services.Abstraction.AssemblyInfo.cs
+C:\Users\SHAHD BADR\OneDrive\Desktop\shit\ECommerce\ECommerce\ECommerce\Core\Services.Abstraction\obj\Debug\net8.0\Services.Abstraction.csproj.CoreCompileInputs.cache
+C:\Users\SHAHD BADR\OneDrive\Desktop\shit\ECommerce\ECommerce\ECommerce\Core\Services.Abstraction\obj\Debug\net8.0\Services.4D1A1826.Up2Date
+C:\Users\SHAHD BADR\OneDrive\Desktop\shit\ECommerce\ECommerce\ECommerce\Core\Services.Abstraction\obj\Debug\net8.0\Services.Abstraction.dll
+C:\Users\SHAHD BADR\OneDrive\Desktop\shit\ECommerce\ECommerce\ECommerce\Core\Services.Abstraction\obj\Debug\net8.0\refint\Services.Abstraction.dll
+C:\Users\SHAHD BADR\OneDrive\Desktop\shit\ECommerce\ECommerce\ECommerce\Core\Services.Abstraction\obj\Debug\net8.0\Services.Abstraction.pdb
+C:\Users\SHAHD BADR\OneDrive\Desktop\shit\ECommerce\ECommerce\ECommerce\Core\Services.Abstraction\obj\Debug\net8.0\ref\Services.Abstraction.dll

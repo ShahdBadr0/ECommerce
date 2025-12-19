@@ -1,0 +1,9 @@
+﻿global using ECommerce.API.Extensions;
+global using Domain.Contracts;
+global using Microsoft.EntityFrameworkCore;
+global using Persistance.Data;
+global using Persistance.Repositories;
+global using StackExchange.Redis;
+global using Microsoft.AspNetCore.Mvc;
+global using Shared.ErrorModels;
+global using System.Net;

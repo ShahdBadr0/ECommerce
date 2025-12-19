@@ -1,0 +1,48 @@
+D:\Route\API\ECommerce\Core\Domain\bin\Debug\net8.0\Domain.deps.json
+D:\Route\API\ECommerce\Core\Domain\bin\Debug\net8.0\Domain.dll
+D:\Route\API\ECommerce\Core\Domain\bin\Debug\net8.0\Domain.pdb
+D:\Route\API\ECommerce\Core\Domain\obj\Debug\net8.0\Domain.GeneratedMSBuildEditorConfig.editorconfig
+D:\Route\API\ECommerce\Core\Domain\obj\Debug\net8.0\Domain.AssemblyInfoInputs.cache
+D:\Route\API\ECommerce\Core\Domain\obj\Debug\net8.0\Domain.AssemblyInfo.cs
+D:\Route\API\ECommerce\Core\Domain\obj\Debug\net8.0\Domain.csproj.CoreCompileInputs.cache
+D:\Route\API\ECommerce\Core\Domain\obj\Debug\net8.0\Domain.dll
+D:\Route\API\ECommerce\Core\Domain\obj\Debug\net8.0\refint\Domain.dll
+D:\Route\API\ECommerce\Core\Domain\obj\Debug\net8.0\Domain.pdb
+D:\Route\API\ECommerce\Core\Domain\obj\Debug\net8.0\ref\Domain.dll
+D:\Route\API\ECommerce\Core\Domain\obj\Debug\net8.0\Domain.csproj.AssemblyReference.cache
+D:\Route\APIs\New folder\ECommerce\ECommerce\Core\Domain\bin\Debug\net8.0\Domain.deps.json
+D:\Route\APIs\New folder\ECommerce\ECommerce\Core\Domain\bin\Debug\net8.0\Domain.dll
+D:\Route\APIs\New folder\ECommerce\ECommerce\Core\Domain\bin\Debug\net8.0\Domain.pdb
+D:\Route\APIs\New folder\ECommerce\ECommerce\Core\Domain\obj\Debug\net8.0\Domain.csproj.AssemblyReference.cache
+D:\Route\APIs\New folder\ECommerce\ECommerce\Core\Domain\obj\Debug\net8.0\Domain.GeneratedMSBuildEditorConfig.editorconfig
+D:\Route\APIs\New folder\ECommerce\ECommerce\Core\Domain\obj\Debug\net8.0\Domain.AssemblyInfoInputs.cache
+D:\Route\APIs\New folder\ECommerce\ECommerce\Core\Domain\obj\Debug\net8.0\Domain.AssemblyInfo.cs
+D:\Route\APIs\New folder\ECommerce\ECommerce\Core\Domain\obj\Debug\net8.0\Domain.csproj.CoreCompileInputs.cache
+D:\Route\APIs\New folder\ECommerce\ECommerce\Core\Domain\obj\Debug\net8.0\Domain.dll
+D:\Route\APIs\New folder\ECommerce\ECommerce\Core\Domain\obj\Debug\net8.0\refint\Domain.dll
+D:\Route\APIs\New folder\ECommerce\ECommerce\Core\Domain\obj\Debug\net8.0\Domain.pdb
+D:\Route\APIs\New folder\ECommerce\ECommerce\Core\Domain\obj\Debug\net8.0\ref\Domain.dll
+C:\Users\SHAHD BADR\OneDrive\Desktop\ECommerce\ECommerce\ECommerce\Core\Domain\bin\Debug\net8.0\Domain.deps.json
+C:\Users\SHAHD BADR\OneDrive\Desktop\ECommerce\ECommerce\ECommerce\Core\Domain\bin\Debug\net8.0\Domain.dll
+C:\Users\SHAHD BADR\OneDrive\Desktop\ECommerce\ECommerce\ECommerce\Core\Domain\bin\Debug\net8.0\Domain.pdb
+C:\Users\SHAHD BADR\OneDrive\Desktop\ECommerce\ECommerce\ECommerce\Core\Domain\obj\Debug\net8.0\Domain.csproj.AssemblyReference.cache
+C:\Users\SHAHD BADR\OneDrive\Desktop\ECommerce\ECommerce\ECommerce\Core\Domain\obj\Debug\net8.0\Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\SHAHD BADR\OneDrive\Desktop\ECommerce\ECommerce\ECommerce\Core\Domain\obj\Debug\net8.0\Domain.AssemblyInfoInputs.cache
+C:\Users\SHAHD BADR\OneDrive\Desktop\ECommerce\ECommerce\ECommerce\Core\Domain\obj\Debug\net8.0\Domain.AssemblyInfo.cs
+C:\Users\SHAHD BADR\OneDrive\Desktop\ECommerce\ECommerce\ECommerce\Core\Domain\obj\Debug\net8.0\Domain.csproj.CoreCompileInputs.cache
+C:\Users\SHAHD BADR\OneDrive\Desktop\ECommerce\ECommerce\ECommerce\Core\Domain\obj\Debug\net8.0\Domain.dll
+C:\Users\SHAHD BADR\OneDrive\Desktop\ECommerce\ECommerce\ECommerce\Core\Domain\obj\Debug\net8.0\refint\Domain.dll
+C:\Users\SHAHD BADR\OneDrive\Desktop\ECommerce\ECommerce\ECommerce\Core\Domain\obj\Debug\net8.0\Domain.pdb
+C:\Users\SHAHD BADR\OneDrive\Desktop\ECommerce\ECommerce\ECommerce\Core\Domain\obj\Debug\net8.0\ref\Domain.dll
+C:\Users\SHAHD BADR\OneDrive\Desktop\shit\ECommerce\ECommerce\ECommerce\Core\Domain\bin\Debug\net8.0\Domain.deps.json
+C:\Users\SHAHD BADR\OneDrive\Desktop\shit\ECommerce\ECommerce\ECommerce\Core\Domain\bin\Debug\net8.0\Domain.dll
+C:\Users\SHAHD BADR\OneDrive\Desktop\shit\ECommerce\ECommerce\ECommerce\Core\Domain\bin\Debug\net8.0\Domain.pdb
+C:\Users\SHAHD BADR\OneDrive\Desktop\shit\ECommerce\ECommerce\ECommerce\Core\Domain\obj\Debug\net8.0\Domain.csproj.AssemblyReference.cache
+C:\Users\SHAHD BADR\OneDrive\Desktop\shit\ECommerce\ECommerce\ECommerce\Core\Domain\obj\Debug\net8.0\Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\SHAHD BADR\OneDrive\Desktop\shit\ECommerce\ECommerce\ECommerce\Core\Domain\obj\Debug\net8.0\Domain.AssemblyInfoInputs.cache
+C:\Users\SHAHD BADR\OneDrive\Desktop\shit\ECommerce\ECommerce\ECommerce\Core\Domain\obj\Debug\net8.0\Domain.AssemblyInfo.cs
+C:\Users\SHAHD BADR\OneDrive\Desktop\shit\ECommerce\ECommerce\ECommerce\Core\Domain\obj\Debug\net8.0\Domain.csproj.CoreCompileInputs.cache
+C:\Users\SHAHD BADR\OneDrive\Desktop\shit\ECommerce\ECommerce\ECommerce\Core\Domain\obj\Debug\net8.0\Domain.dll
+C:\Users\SHAHD BADR\OneDrive\Desktop\shit\ECommerce\ECommerce\ECommerce\Core\Domain\obj\Debug\net8.0\refint\Domain.dll
+C:\Users\SHAHD BADR\OneDrive\Desktop\shit\ECommerce\ECommerce\ECommerce\Core\Domain\obj\Debug\net8.0\Domain.pdb
+C:\Users\SHAHD BADR\OneDrive\Desktop\shit\ECommerce\ECommerce\ECommerce\Core\Domain\obj\Debug\net8.0\ref\Domain.dll
